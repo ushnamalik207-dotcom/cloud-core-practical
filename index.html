@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Core Practical</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #1e293b;
+      padding: 28px;
+      border-radius: 12px;
+      max-width: 460px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+      color: #38bdf8;
+    }
+    p {
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+    button {
+      margin-top: 14px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #status {
+      margin-top: 14px;
+      font-size: 14px;
+      color: #4ade80;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Cloud Core Practical</h1>
+    <p>Basic HTML page deployed for cloud computing lab and hosting practice.</p>
+    <button onclick="checkStatus()">Check Status</button>
+    <div id="status"></div>
+  </div>
+
+  <script>
+    function checkStatus() {
+      document.getElementById("status").textContent =
+        "App is live at: " + new Date().toLocaleTimeString();
+    }
+  </script>
+</body>
+</html>
